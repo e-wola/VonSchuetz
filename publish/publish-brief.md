@@ -33,7 +33,7 @@ Dunkle Bühne, helle Arbeitsflächen und ein einziges Rot aus dem Logo für alle
 - GSAP animations: study-drift, step-forward, file-open, ring-turn, weight, clock-rows, read-through, line-fill, desk-drift
 - Checked in Chrome: 11 widths from 320 to 1920 px without horizontal scrolling, links, both forms, menus, both tools, keyboard, reduced motion
 - axe-core accessibility scan: 0 violations on all 10 pages
-- Lighthouse on a local server, mobile performance: practice pages 99 (one later run 86), contact page 100, home 66 to 97 and very uneven. Do not quote a speed figure for the home page
+- Google PageSpeed Insights on the live preview, home page, 2027-01-01 (one run): performance 100 on mobile and 100 on desktop, accessibility 100, best practices 100. Mobile: largest contentful paint 1.4 s, blocking time 0 ms, layout shift 0. SEO 66 only because the preview is set to noindex
 - Not measured: real devices, Safari, Firefox
 
 ## Text blocks for the case study page (German)
