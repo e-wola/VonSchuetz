@@ -1,0 +1,6 @@
+docs/
+00-client-data.md
+src/img-raw/
+__pycache__/
+node_modules/
+*.log
